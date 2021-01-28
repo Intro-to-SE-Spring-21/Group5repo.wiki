@@ -1,7 +1,6 @@
 # User Story #1   Login  
 As a user, I want to be able to create my account and my login information.  
 [Additional Feature]  
-
 Priority: High  
 Risk: Low  
 Story Points: 2  
