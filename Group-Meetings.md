@@ -1,2 +1,18 @@
 ## Jan 24, 2021
 
+```
+* Met at 5:00 PM
+* Added team member info to README file in GitHub
+* Used pull requests after checking the info everyone was adding
+* Added core features descriptions as issues on GitHub
+* Created 2 pages for the Wiki
+* Set up future meeting times
+* Updated GitHub Team info
+* Set all present team members to Maintainer for easier management
+* Emailed TA about one group member that still hasn’t been invited to the GitHub organization
+```
+
+## Jan 28, 2021
+```
+* Met at 3:05 PM
+```
