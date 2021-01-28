@@ -59,22 +59,36 @@ Sub Stories:
 ***
 
 #User Story #6   View User Feed
+
 As a user, I want to be able to view my feed of other user’s posts
+
 [Additional Feature]
+
 Priority: High
+
 Risk: Medium
+
 Story Points: 3
+
 Sub Stories:
+
 * As a user, I want to be able to scroll through posts from users I follow.
 
 ***
 
 #User Story #7   Notify Users of Liked Posts
+
 As a user, I want to be able to be notified when someone likes my post
+
 [Additional Feature]
+
 Priority: Medium
+
 Risk: Medium
+
 Story Points: 3
+
 Sub Stories:
+
 * As a user, I want to be able to see who has liked my post
 * As a user, I want to be able to turn off my notifications for liked posts
