@@ -23,7 +23,7 @@ Sub Stories:
 
 ***
 
-#User Story #3   Like a Tweet  
+# User Story #3   Like a Tweet  
 As a user, I want to be able to like a tweet  
 [Core Feature]  
 Priority: High  
@@ -58,7 +58,7 @@ Sub Stories:
 
 ***
 
-#User Story #6   View User Feed  
+# User Story #6   View User Feed  
 As a user, I want to be able to view my feed of other user’s posts  
 [Additional Feature]  
 Priority: High  
@@ -69,7 +69,7 @@ Sub Stories:
 
 ***
 
-#User Story #7   Notify Users of Liked Posts  
+# User Story #7   Notify Users of Liked Posts  
 As a user, I want to be able to be notified when someone likes my post  
 [Additional Feature]  
 Priority: Medium  
