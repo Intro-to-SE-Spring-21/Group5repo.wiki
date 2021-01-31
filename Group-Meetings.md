@@ -15,4 +15,8 @@
 ## Jan 28, 2021
 ```
 * Met at 3:05 PM
+* Added new Issues
+* Edited pre-existing Issues
+* Finally got Jackson in the team
+* Added User Stories
 ```
