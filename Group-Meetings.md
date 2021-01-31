@@ -21,3 +21,9 @@
 * Added User Stories
 * Added pages and info to the Wiki
 ```
+
+## Jan 31, 2021
+
+* Added requirements
+* Set up web server
+* Added wiki page for web server
