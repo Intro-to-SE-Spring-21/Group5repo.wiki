@@ -19,4 +19,5 @@
 * Edited pre-existing Issues
 * Finally got Jackson in the team
 * Added User Stories
+* Added pages and info to the Wiki
 ```
