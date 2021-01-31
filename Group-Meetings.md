@@ -1,6 +1,4 @@
 ## Jan 24, 2021
-
-```
 * Met at 5:00 PM
 * Added team member info to README file in GitHub
 * Used pull requests after checking the info everyone was adding
@@ -10,20 +8,16 @@
 * Updated GitHub Team info
 * Set all present team members to Maintainer for easier management
 * Emailed TA about one group member that still hasn’t been invited to the GitHub organization
-```
-
+  
 ## Jan 28, 2021
-```
 * Met at 3:05 PM
 * Added new Issues
 * Edited pre-existing Issues
 * Finally got Jackson in the team
 * Added User Stories
 * Added pages and info to the Wiki
-```
-
+  
 ## Jan 31, 2021
-
 * Added requirements
 * Set up web server
 * Added wiki page for web server
