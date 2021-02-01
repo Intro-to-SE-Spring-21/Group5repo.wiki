@@ -42,10 +42,11 @@ Risk: Low
 Story Points: 2  
 Sub Stories:  
 * As a user, I want to be able to click a button that will symbolize a like
+* As a user, I want to be able to click the like button to unlike a tweet if it is already liked
 
 ***
 
-# User Story #4   Follow a User  
+# User Story #5   Follow a User  
 As a user, I want to be able follow a user from my user account.  
 [Core Feature]  
 Priority: High  
@@ -53,22 +54,21 @@ Risk: Low
 Story Points: 2  
 Sub Stories:  
 * As a user, I want to be able to click a button to follow a user
-* As a user, I want to be able to see the posts from the users I follow
 
 ***
 
-# User Story #5   View Other User’s Posts  
-As a user, I want to be able to view other user’s posts/tweets.  
+# User Story #6   View User Posts  
+As a user, I want to be able to view a user's profile/tweets.  
 [Additional Feature]  
 Priority: High  
 Risk: Medium  
 Story Points: 3  
 Sub Stories:  
-* As a user, I want to be able to click on a user's account and view their posts.
+* As a user, I want to be able to click on a user's account and view their posts
 
 ***
 
-# User Story #6   View User Feed  
+# User Story #7   View Personal Feed  
 As a user, I want to be able to view my feed of other user’s posts  
 [Additional Feature]  
 Priority: High  
@@ -76,6 +76,17 @@ Risk: Medium
 Story Points: 3  
 Sub Stories:  
 * As a user, I want to be able to scroll through posts from users I follow.
+
+***
+
+# User Story #8   View General Feed
+As a user, I want to be able to view a feed of general posts when I don't follow anyone
+[Additional Feature]
+Priority: Medium
+Risk: Medium
+Story Points: 2
+Sub Stories:
+* As a user, I want to be able to scroll through posts from random users while I am not following anyone
 
 ***
 
@@ -88,3 +99,7 @@ Story Points: 3
 Sub Stories:
 * As a user, I want to be notified when someone likes my post
 * As a user, I want to be notified when someone follows me
+
+***
+
+# Optional User Story   Private Account
