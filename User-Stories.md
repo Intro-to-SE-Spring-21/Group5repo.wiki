@@ -1,37 +1,47 @@
-# User Story #1   Login  
+# User Story #1   Register
+As a user, I want to be able to create my account and login information.
+[Additional Feature]
+Priority: High
+Risk: Low
+Story Points: 2
+Sub Stories:
+* As a user, I want to be able to click the Register button and set up my account
+
+***
+
+# User Story #2   Login  
 As a user, I want to be able to create my account and my login information.  
 [Additional Feature]  
 Priority: High  
 Risk: Low  
 Story Points: 2  
 Sub Stories:  
-* As a user, I want to be able to navigate to the login page and set up my account
 * As a user, I want to be able to submit my login information to log into my account
 * As a user, I want to be sent directly to my feed after successfully logging in
 
 ***
 
-# User Story #2   Post a Tweet  
+# User Story #3   Post a Tweet  
 As a user, I want to be able to post a tweet and have others view the post.  
 [Core Feature]  
 Priority: High  
 Risk: Low  
 Story Points: 2  
 Sub Stories:  
+* As a user, I want to be able to click a button that allows me to post a tweet
 * As a user, I want to be able to type in a message and post it
 * As a user, I want my post to be visible by those who follow me
 
 ***
 
-# User Story #3   Like a Tweet  
+# User Story #4   Like a Tweet  
 As a user, I want to be able to like a tweet  
 [Core Feature]  
 Priority: High  
 Risk: Low  
 Story Points: 2  
 Sub Stories:  
-* As a user, I want to be able to click a button that will symbolize a like.
-* As a user, I want to be able to be notified when someone likes my post.
+* As a user, I want to be able to click a button that will symbolize a like
 
 ***
 
@@ -69,12 +79,12 @@ Sub Stories:
 
 ***
 
-# User Story #7   Notify Users of Liked Posts  
-As a user, I want to be able to be notified when someone likes my post  
-[Additional Feature]  
-Priority: Medium  
-Risk: Medium  
-Story Points: 3  
-Sub Stories:  
-* As a user, I want to be able to see who has liked my post
-* As a user, I want to be able to turn off my notifications for liked posts
+# Optional User Story   Notifications
+As a user, I want to be able to receive notifications
+[Optional Feature]
+Priority: Low
+Risk: High
+Story Points: 3
+Sub Stories:
+* As a user, I want to be notified when someone likes my post
+* As a user, I want to be notified when someone follows me
