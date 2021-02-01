@@ -18,6 +18,7 @@
 * Added pages and info to the Wiki
   
 ## Jan 31, 2021
+* Met at 5:30 PM
 * Added requirements
 * Set up web server
 * Added wiki page for web server
