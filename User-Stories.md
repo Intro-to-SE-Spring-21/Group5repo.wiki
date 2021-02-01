@@ -57,14 +57,15 @@ Sub Stories:
 
 ***
 
-# User Story #6   View User Posts  
+# User Story #6   View User Profile  
 As a user, I want to be able to view a user's profile/tweets.  
 [Additional Feature]  
 Priority: High  
 Risk: Medium  
 Story Points: 3  
 Sub Stories:  
-* As a user, I want to be able to click on a user's account and view their posts
+* As a user, I want to be able to click on a user's account and view their posts  
+* As a user, I want to be able to click on a user's account and view their profile  
 
 ***
 
@@ -75,31 +76,64 @@ Priority: High
 Risk: Medium  
 Story Points: 3  
 Sub Stories:  
-* As a user, I want to be able to scroll through posts from users I follow.
+* As a user, I want to be able to scroll through posts from users I follow.  
 
 ***
 
-# User Story #8   View General Feed
-As a user, I want to be able to view a feed of general posts when I don't follow anyone
+# User Story #8   View General Feed  
+As a user, I want to be able to view a feed of general posts when I don't follow anyone  
+[Additional Feature]  
+Priority: Medium  
+Risk: Medium  
+Story Points: 2  
+Sub Stories:  
+* As a user, I want to be able to scroll through posts from random users while I am not following anyone  
+
+***
+
+# User Story #9   View User's Follower/Following List
+As a user, I want to be able to view a list of a user's connections
+As a user, I want to be able to view a list of who the user is following
 [Additional Feature]
 Priority: Medium
-Risk: Medium
+Risk: Low
 Story Points: 2
 Sub Stories:
-* As a user, I want to be able to scroll through posts from random users while I am not following anyone
+* As a user, I want to be able to scroll through a list of who the user is following
+* As a user, I want to be able to scroll through a list of the user's followers
+
 
 ***
 
-# Optional User Story   Notifications
-As a user, I want to be able to receive notifications
-[Optional Feature]
-Priority: Low
-Risk: High
-Story Points: 3
-Sub Stories:
-* As a user, I want to be notified when someone likes my post
-* As a user, I want to be notified when someone follows me
+# Optional User Story   Notifications  
+As a user, I want to be able to receive notifications  
+[Optional Feature]  
+Priority: Low  
+Risk: High  
+Story Points: 3  
+Sub Stories:  
+* As a user, I want to be notified when someone likes my post  
+* As a user, I want to be notified when someone follows me  
 
 ***
 
-# Optional User Story   Private Account
+# Optional User Story   Private Account  
+As a user, I want to be able to make my account private  
+[Optional Feature]  
+Priority: Low  
+Risk: High  
+Story Points: 2  
+Sub Stories:  
+* As a user, I want to be able to hide my account from the public  
+* As a user, I want to be able to make my tweets invisible unless someone follows me  
+
+***
+
+# Optional User Story   Comments  
+As a user, I want to be able to comment under a post  
+[Optional Feature]  
+Priority: Low  
+Risk: High  
+Story Points: 2
+Sub Stories:  
+* As a user, I want to be able to post a comment in reply to another post  
