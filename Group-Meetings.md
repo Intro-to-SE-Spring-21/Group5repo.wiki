@@ -21,3 +21,6 @@
 * Added requirements
 * Set up web server
 * Added wiki page for web server
+* Edited User Stories
+* Edited README to include languages, framework, and project description
+* Wireframing website
