@@ -81,13 +81,13 @@ Sub Stories:
 ***
 
 # User Story #8   View General Feed  
-As a user, I want to be able to view a feed of general posts when I don't follow anyone  
+As a user, I want to be able to view a feed of general posts when not logged in  
 [Additional Feature]  
 Priority: Medium  
 Risk: Medium  
 Story Points: 2  
 Sub Stories:  
-* As a user, I want to be able to scroll through posts from random users while I am not following anyone  
+* As a user, I want to be able to scroll through posts from random users while not logged in
 
 ***
 
