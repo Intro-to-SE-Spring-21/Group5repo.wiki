@@ -91,18 +91,30 @@ Sub Stories:
 
 ***
 
-# User Story #9   View User's Follower/Following List
-As a user, I want to be able to view a list of a user's connections
-As a user, I want to be able to view a list of who the user is following
-[Additional Feature]
-Priority: Medium
-Risk: Low
-Story Points: 2
-Sub Stories:
-* As a user, I want to be able to scroll through a list of who the user is following
-* As a user, I want to be able to scroll through a list of the user's followers
+# User Story #9   View User's Follower/Following List  
+As a user, I want to be able to view a list of a user's connections  
+As a user, I want to be able to view a list of who the user is following  
+[Additional Feature]  
+Priority: Medium  
+Risk: Low  
+Story Points: 2  
+Sub Stories:  
+* As a user, I want to be able to scroll through a list of who the user is following  
+* As a user, I want to be able to scroll through a list of the user's followers  
 
+***
 
+# User Story #10   Settings Page  
+As a user, I want to be able to change login info  
+[Additional Feature]  
+Priority: Low  
+Risk: Low  
+Story Points: 2  
+Sub Stories:  
+* As a user, I want to be able to go to a page to change my user name
+* As a user, I want to be able to go to a page to change my password
+* As a user, I want to be able to go to a page to change my profile picture
+* As a user, I want to be able to go to a page to change my bio
 ***
 
 # Optional User Story   Notifications  
