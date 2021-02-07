@@ -1,4 +1,4 @@
-# Important File Locations
+## Important File Locations
 
 Files explicitly for website are located in `/var/www/html/`
 
