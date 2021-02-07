@@ -28,4 +28,5 @@
 
 ## Feb 7, 2021
 * Met at 5:00 PM
-* 
+* Decided team roles
+* Discussed working plan
