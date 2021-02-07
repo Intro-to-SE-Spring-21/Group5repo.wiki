@@ -6,7 +6,7 @@ Home page located at `/var/www/html/index.php` - used to navigate to latest test
 
 Latest Github repo is stored in `~/github_repos/`
 
-## How to update server to latest github version
+## How to update server to latest version of this repo
 
 1) run `./update_server.sh <insert version number here>` on server
 2) refresh webpage
