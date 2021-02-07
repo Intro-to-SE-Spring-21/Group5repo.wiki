@@ -25,3 +25,7 @@
 * Edited User Stories
 * Edited README to include languages, framework, and project description
 * Wireframing website
+
+## Feb 7, 2021
+* Met at 5:00 PM
+* 
