@@ -22,3 +22,4 @@ Breaks down requirements and planned features in layman's terms
 ***
 
 ### Web Server
+Contains info regarding the web server being used to host the website
