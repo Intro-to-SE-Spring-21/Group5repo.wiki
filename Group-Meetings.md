@@ -30,3 +30,5 @@
 * Met at 5:00 PM
 * Decided team roles
 * Discussed working plan
+* Figured out how to link JavaScript and HTML
+* Went over using Linux to view and edit web server
