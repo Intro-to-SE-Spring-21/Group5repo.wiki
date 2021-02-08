@@ -11,4 +11,14 @@ Details each member's abilities and roles
 
 ***
 
-###
+### Requirements
+Explains requirements for the website's completion
+
+***
+
+### User Stories
+Breaks down requirements and planned features in layman's terms
+
+***
+
+### Web Server
