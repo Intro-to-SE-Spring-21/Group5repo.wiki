@@ -32,3 +32,8 @@
 * Discussed working plan
 * Figured out how to link JavaScript and HTML
 * Went over using Linux to view and edit web server
+
+## Feb 19, 2021
+* Met at 3:00 PM
+* Added basic HTML and CSS pages
+* Discussed GitHub Pages for web hosting
