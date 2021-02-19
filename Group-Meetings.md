@@ -40,4 +40,7 @@
 * Planned out agenda for next week
 * Assigned tasks to members
 * Rachel: Set up HTML and PHP Forms
-* Rest of team: Set up PHP to SQL database
+* Lundy: Issue Documentation and Diagrams
+* Thomas: Task Breakdown for every story
+* Jackson: Processing data from HTML and adding it to database
+* Lundy/Thomas/Jackson: Set up PHP to SQL database
