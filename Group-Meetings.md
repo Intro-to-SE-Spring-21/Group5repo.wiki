@@ -37,3 +37,7 @@
 * Met at 3:00 PM
 * Added basic HTML and CSS pages
 * Discussed GitHub Pages for web hosting
+* Planned out agenda for next week
+* Assigned tasks to members
+* Rachel: Set up HTML and PHP Forms
+* Rest of team: Set up PHP to SQL database
