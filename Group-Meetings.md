@@ -44,3 +44,9 @@
 * Thomas: Task Breakdown for every story
 * Jackson: Processing data from HTML and adding it to database
 * Lundy/Thomas/Jackson: Set up PHP to SQL database
+
+## Feb 28, 2021
+* Met at 5:00 PM
+* Discussed database set up
+* Created Register page
+* 
