@@ -110,7 +110,11 @@ Priority: High
 Risk: Medium  
 Story Points: 3  
 Sub Stories:  
-* As a user, I want to be able to scroll through posts from users I follow.  
+* As a user, I want to be able to scroll through posts from users I follow.
+
+Task Breakdown:
+* Open Home Page
+* View tweets of who user is following.
 
 ***
 
@@ -123,6 +127,9 @@ Story Points: 2
 Sub Stories:  
 * As a user, I want to be able to scroll through posts from random users while not logged in
 
+Task Breakdown
+* Open Home Page
+* View randomized tweets.
 ***
 
 # User Story #9   View User's Follower/Following List  
