@@ -4,6 +4,7 @@ As a user, I want to be able to create my account and login information.
 Priority: High
 Risk: Low
 Story Points: 2
+
 Sub Stories:
 * As a user, I want to be able to click the Register button and set up my account
 Task Breakdown:
