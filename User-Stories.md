@@ -145,7 +145,7 @@ Sub Stories:
 
 Task Breakdown:
 * Create Follower/Following Page
-* Display who a user is following and followers of user.
+* Display who a user is following and followers of user
 
 ***
 
@@ -160,6 +160,12 @@ Sub Stories:
 * As a user, I want to be able to go to a page to change my password
 * As a user, I want to be able to go to a page to change my profile picture
 * As a user, I want to be able to go to a page to change my bio
+
+Task Breakdown:
+* Create Settings Page
+* Click change username or password
+* Enter new username or password
+
 ***
 
 # Optional User Story   Notifications  
