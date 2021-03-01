@@ -94,7 +94,12 @@ Risk: Medium
 Story Points: 3  
 Sub Stories:  
 * As a user, I want to be able to click on a user's account and view their posts  
-* As a user, I want to be able to click on a user's account and view their profile  
+* As a user, I want to be able to click on a user's account and view their profile
+
+Task Breakdown:
+* Create User Profile Page
+* Redirect to Profile Page via Search
+* Redirect to Profile Page via user Tweet.
 
 ***
 
