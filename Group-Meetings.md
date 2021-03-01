@@ -49,4 +49,4 @@
 * Met at 5:00 PM
 * Discussed database set up
 * Created Register page
-* 
+* Discussed what is to come for Sprint 3
