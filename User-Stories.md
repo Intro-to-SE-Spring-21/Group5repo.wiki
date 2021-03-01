@@ -78,6 +78,11 @@ Story Points: 2
 Sub Stories:  
 * As a user, I want to be able to click a button to follow a user
 
+Task Breakdown:
+* Click Follow User Button
+* Add Follower to user
+* Store information/ID about user
+
 ***
 
 # User Story #6   View User Profile  
