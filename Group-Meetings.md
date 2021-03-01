@@ -48,6 +48,6 @@
 ## Feb 28, 2021
 * Met at 5:00 PM
 * Discussed database set up
-* Created Register page
+* Created Login, Register, and Settings Pages
 * Discussed what is to come for Sprint 3
-* User Stories issues created.
+* User Story issues created
