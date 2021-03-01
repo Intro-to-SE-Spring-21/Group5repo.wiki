@@ -99,7 +99,7 @@ Sub Stories:
 Task Breakdown:
 * Create User Profile Page
 * Redirect to Profile Page via Search
-* Redirect to Profile Page via user Tweet
+* Redirect to Profile Page via user tweet
 
 ***
 
@@ -129,7 +129,7 @@ Sub Stories:
 
 Task Breakdown
 * Open Home Page
-* View randomized tweets.
+* View randomized tweets
 ***
 
 # User Story #9   View User's Follower/Following List  
@@ -141,7 +141,11 @@ Risk: Low
 Story Points: 2  
 Sub Stories:  
 * As a user, I want to be able to scroll through a list of who the user is following  
-* As a user, I want to be able to scroll through a list of the user's followers  
+* As a user, I want to be able to scroll through a list of the user's followers
+
+Task Breakdown:
+* Create Follower/Following Page
+* Display who a user is following and followers of user.
 
 ***
 
