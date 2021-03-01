@@ -63,6 +63,10 @@ Sub Stories:
 * As a user, I want to be able to click a button that will symbolize a like
 * As a user, I want to be able to click the like button to unlike a tweet if it is already liked
 
+Task Breakdown:
+* Have Like Button
+* Add 1 like to number of likes
+* Change Like Button to Unlike Button
 ***
 
 # User Story #5   Follow a User  
