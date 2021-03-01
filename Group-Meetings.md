@@ -50,4 +50,4 @@
 * Discussed database set up
 * Created Register page
 * Discussed what is to come for Sprint 3
-* User Stories issues created for Sprint 2 and assigned.
+* User Stories issues created.
