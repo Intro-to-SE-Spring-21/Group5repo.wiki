@@ -99,7 +99,7 @@ Sub Stories:
 Task Breakdown:
 * Create User Profile Page
 * Redirect to Profile Page via Search
-* Redirect to Profile Page via user Tweet.
+* Redirect to Profile Page via user Tweet
 
 ***
 
@@ -114,7 +114,7 @@ Sub Stories:
 
 Task Breakdown:
 * Open Home Page
-* View tweets of who user is following.
+* View tweets of who user is following
 
 ***
 
