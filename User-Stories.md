@@ -46,6 +46,11 @@ Sub Stories:
 * As a user, I want to be able to type in a message and post it
 * As a user, I want my post to be visible by those who follow me
 
+Task Breakdown:
+* Make Tweet Page
+* Enter Tweet Title
+* Enter tweet details
+* Redirect to home page
 ***
 
 # User Story #4   Like a Tweet  
