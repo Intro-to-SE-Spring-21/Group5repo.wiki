@@ -10,8 +10,9 @@ Sub Stories:
 
 Task Breakdown:
 * Make Register Page
-* Enter username/handle
-* Enter password/confirm password
+* Create/Enter username/handle
+* Create/Enter password/confirm password
+* Redirect to home page
 
 ***
 
@@ -20,10 +21,17 @@ As a user, I want to be able to create my account and my login information.
 [Additional Feature]  
 Priority: High  
 Risk: Low  
-Story Points: 2  
+Story Points: 2
+  
 Sub Stories:  
 * As a user, I want to be able to submit my login information to log into my account
 * As a user, I want to be sent directly to my feed after successfully logging in
+
+Task Breakdown:
+* Make Login Page
+* Enter username
+* Enter password
+* Redirect to home page
 
 ***
 
