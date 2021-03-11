@@ -51,3 +51,19 @@
 * Created Login, Register, and Settings Pages
 * Discussed what is to come for Sprint 3
 * User Story issues created
+* Started moving things to NodeJS
+
+## Mar 9, 2021
+* Met at 6:00 PM
+* Discussed pros/cons for implementing NodeJS
+* Discussed plans for finishing Sprint 3
+* Discussed strategy for starting Sprint 4
+
+## Mar 11, 2021
+* Abandoned NodeJS
+* Moved back to PHP/SQL plan
+* Set up local WAMP servers
+* Set up database
+* Converted .html files to .php
+* Connected .php files to database
+* Optimized HTML and CSS
