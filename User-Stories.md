@@ -130,6 +130,9 @@ Task Breakdown:
 * Redirect to Profile Page via Search
 * Redirect to Profile Page via user tweet
 
+Acceptance Testing:
+* Once the user clicks on a user handle from homepage, redirect the user profile page.
+* Displays follower/following info and also username and BIO.
 ***
 
 # User Story #7   View Personal Feed  
@@ -145,6 +148,10 @@ Task Breakdown:
 * Open Home Page
 * View tweets of who user is following
 
+Acceptance Testing:
+* Once a user is logged in to their account. Display a new feed.
+* The feed should consist of who they are following's tweets.
+
 ***
 
 # User Story #8   View General Feed  
@@ -159,6 +166,10 @@ Sub Stories:
 Task Breakdown
 * Open Home Page
 * View randomized tweets
+
+Acceptance Testing:
+* 
+
 ***
 
 # User Story #9   View User's Follower/Following List  
