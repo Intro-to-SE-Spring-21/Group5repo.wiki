@@ -38,6 +38,12 @@ Task Breakdown:
 * Enter password
 * Redirect to home page
 
+Acceptance Testing:
+* After registering, login is required.
+* User enters login username and password.
+* Check database for stored username and password.
+* Login and return user to feed/home page.
+
 ***
 
 # User Story #3   Post a Tweet  
@@ -56,6 +62,14 @@ Task Breakdown:
 * Enter Tweet Title
 * Enter tweet details
 * Redirect to home page
+
+Acceptance Testing:
+* Requires user to be logged in.
+* Click post on home/feed page.
+* Enter in title/content.
+* Stores each tweet into database.
+* Displays your tweet/ other tweets on feed.
+
 ***
 
 # User Story #4   Like a Tweet  
@@ -71,7 +85,12 @@ Sub Stories:
 Task Breakdown:
 * Have Like Button
 * Add 1 like to number of likes
-* Change Like Button to Unlike Button
+
+Acceptance Testing:
+* Click on a tweet from feed/home page.
+* View and press the like button and should change like number by 1 and store like number.
+* Continue on home page with tweet.
+
 ***
 
 # User Story #5   Follow a User  
@@ -88,6 +107,11 @@ Task Breakdown:
 * Add Follower to user
 * Store information/ID about user
 * Change Button To Unfollow Button
+
+Acceptance Testing:
+* Click On the Follow Button from Home/Feed Page
+* Changes User following by 1 and for other user followed by 1.
+* Updates Follower/Following and continues on Feed Page.
 
 ***
 
