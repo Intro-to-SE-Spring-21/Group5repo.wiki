@@ -15,9 +15,9 @@ Task Breakdown:
 * Redirect to home page
 
 Acceptance Testing:
-*
-*
-
+*Once a user decides to create an account, clicks register.
+*User enters valid username and password and confirms password.
+*Stores user data into database.
 
 ***
 
