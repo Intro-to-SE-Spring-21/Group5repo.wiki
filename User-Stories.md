@@ -168,7 +168,8 @@ Task Breakdown
 * View randomized tweets
 
 Acceptance Testing:
-* 
+* Once someone enters the website, the user should be directed to the login page.
+* Click on the button and path to the feed with the randomized tweets.
 
 ***
 
@@ -186,6 +187,12 @@ Sub Stories:
 Task Breakdown:
 * Create Follower/Following Page
 * Display who a user is following and followers of user
+
+
+Acceptance Testing:
+* Once the user ends up following/followed, info is stored and updated.
+* Click on either users followers or following.
+* Redirect to the page and displays a list of users followers/ following.
 
 ***
 
@@ -205,6 +212,11 @@ Task Breakdown:
 * Create Settings Page
 * Click change username or password
 * Enter new username or password
+
+Acceptance Testing:
+* Once the user clicks on the settings button while logged in, redirects to the settings page.
+* User can either change username, password, or edit BIO.
+* Saves new data and stores it into the database.
 
 ***
 
