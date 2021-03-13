@@ -14,6 +14,11 @@ Task Breakdown:
 * Create/Enter password/confirm password
 * Redirect to home page
 
+Acceptance Testing:
+*
+*
+
+
 ***
 
 # User Story #2   Login  
