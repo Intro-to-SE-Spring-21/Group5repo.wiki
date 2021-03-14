@@ -52,6 +52,7 @@
 * Discussed what is to come for Sprint 3
 * User Story issues created
 * Started moving things to NodeJS
+* Attempted implementing Travis CI
 
 ## Mar 9, 2021
 * Met at 6:00 PM
@@ -67,3 +68,11 @@
 * Converted .html files to .php
 * Connected .php files to database
 * Optimized HTML and CSS
+
+## Mar 13, 2021
+* Implemented Like A Tweet core feature
+* Created settings.html and follow.html
+* Added in headers and buttons for home.php
+* Styled follow.html
+* Attempted implementing Travis CI again
+* Removed unused and unnecessary files
