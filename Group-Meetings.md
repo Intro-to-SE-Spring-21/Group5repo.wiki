@@ -76,3 +76,8 @@
 * Styled follow.html
 * Attempted implementing Travis CI again
 * Removed unused and unnecessary files
+
+## Mar 14, 2021
+* Added error messages to registerAccount.html and loginPage.html
+* Added functionality for creating an account, logging in, and following users
+* Successfully implemented Travis CI
