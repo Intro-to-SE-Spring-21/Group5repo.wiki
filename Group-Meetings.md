@@ -82,3 +82,7 @@
 * Updated SQL and databases to accommodate functionality with users
 * Added functionality for creating an account, logging in, and following users
 * Successfully implemented Travis CI
+
+## Mar 24, 2021
+* Planned out test cases Travis CI
+* Fixed some conflicts
