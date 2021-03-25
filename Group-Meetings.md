@@ -84,5 +84,6 @@
 * Successfully implemented Travis CI
 
 ## Mar 24, 2021
+* Met at 7:00 PM
 * Planned out test cases Travis CI
 * Fixed some conflicts
