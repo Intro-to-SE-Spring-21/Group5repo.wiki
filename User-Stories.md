@@ -10,13 +10,13 @@ Sub Stories:
 
 Task Breakdown:
 * Make Register Page
-* Create/Enter username/handle
-* Create/Enter password/confirm password
+* Enter username, password, and confirm password
+* Store info into database
 
 Acceptance Testing:
-* Once a user decides to create an account, clicks register.
-* User enters valid username and password and confirms password.
-* Stores user data into database.
+* Click register
+* Enter valid username and password and confirm password
+* Verify user data stored into database
 
 ***
 
