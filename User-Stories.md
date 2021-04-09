@@ -21,7 +21,7 @@ Acceptance Testing:
 ***
 
 # User Story #2   Login to Account  
-As a user, I want to be able to create my account and my login information.  
+As a user, I want to be able to log into my account  
 [Additional Feature]  
 Priority: High  
 Risk: Low  
@@ -35,6 +35,7 @@ Task Breakdown:
 * Make Login Page
 * Enter username and password
 * Verify login information
+* Log user into account
 * Redirect to home page
 
 Acceptance Testing:
@@ -64,7 +65,7 @@ Task Breakdown:
 * Redirect to home page
 
 Acceptance Testing:
-* Requires user to be logged in
+* User must be logged in
 * Click Post a Beanz on home page
 * Enter in title/body
 * Store each tweet into database
@@ -88,10 +89,10 @@ Task Breakdown:
 * Show updated like count
 
 Acceptance Testing:
+* User must be logged in
 * Click on a tweet from feed/home page
 * View and press the like button
 * Like count should increase by 1 and display updated count
-* Continue on home page with tweet
 
 ***
 
@@ -111,10 +112,12 @@ Task Breakdown:
 * Store follow information for both users
 
 Acceptance Testing:
+* User must be logged in
 * Click On the Follow Button from home page
 * Increment followed user's Follower count by 1
 * Increment following user's Following count by 1
-* Updates both user's Follow list and continues on home page
+* Update both user's Follow list
+* View Follows page to observe changes
 
 ***
 
@@ -138,7 +141,7 @@ Acceptance Testing:
 * Click on View Profile button in home page user info
 * Redirect the User Profile page
 * Display username, handle, bio, and follow info
-* Feed should consist of their tweets and tweets from users they follow
+* Feed displays their tweets and tweets from users they follow
 
 ***
 
@@ -181,8 +184,6 @@ Task Breakdown:
 
 
 Acceptance Testing:
-* Click Follow Users in home page user info
-* Follow info for both users is stored and updated
 * Click View Follows in home page user info
 * Redirect to Follow Page and display list of followers and following users
 
@@ -194,6 +195,7 @@ As a user, I want to be able to change my bio and username
 Priority: Low  
 Risk: Low  
 Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to go to a page to change my username
 * As a user, I want to be able to go to a page to change my bio
@@ -208,5 +210,49 @@ Acceptance Testing:
 * Redirect to Settings page
 * Enter either new username or bio in form and click submit
 * Store new data in database to replace old data
+* View User Profile to observe changes
 
 ***
+
+# User Story #10   Likes List  
+As a user, I want to be able to view who liked a tweet  
+[Additional Feature]  
+Priority: Low  
+Risk: Low  
+Story Points: 2  
+
+Sub Stories:  
+* As a user, I want to be able to see who liked each tweet
+
+Task Breakdown
+* Create Likes List Page
+* Access database to navigate to a page for each tweet
+* Access database to display all users who have liked a tweet
+
+Acceptance Testing:
+* Click on a tweet from feed/home page
+* Click on the like count
+* Redirect to tweet's Like List page
+* View list of users who have liked the post
+
+***
+
+# User Story #2   Logout of Account  
+As a user, I want to be able to log out of my account  
+[Additional Feature]  
+Priority: Medium  
+Risk: Low  
+Story Points: 2  
+
+Sub Stories:  
+* As a user, I want to be able to click a button and be logged out of my account
+
+Task Breakdown:
+* Make Logout button appear over Login button when logged in
+* Clear session data
+* Log user out of account
+
+Acceptance Testing:
+* User must be logged in
+* Click Logout button
+* Verify that user is logged out
