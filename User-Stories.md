@@ -1,4 +1,4 @@
-# User Story #1   Register  
+# User Story #1   Register Account  
 As a user, I want to be able to create my account and login information.  
 [Additional Feature]  
 Priority: High  
