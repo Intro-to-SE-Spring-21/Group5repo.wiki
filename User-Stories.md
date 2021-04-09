@@ -219,36 +219,3 @@ Acceptance Testing:
 * Saves new data and stores it into the database.
 
 ***
-
-# Optional User Story   Notifications  
-As a user, I want to be able to receive notifications  
-[Optional Feature]  
-Priority: Low  
-Risk: High  
-Story Points: 3  
-Sub Stories:  
-* As a user, I want to be notified when someone likes my post  
-* As a user, I want to be notified when someone follows me  
-
-***
-
-# Optional User Story   Private Account  
-As a user, I want to be able to make my account private  
-[Optional Feature]  
-Priority: Low  
-Risk: High  
-Story Points: 2  
-Sub Stories:  
-* As a user, I want to be able to hide my account from the public  
-* As a user, I want to be able to make my tweets invisible unless someone follows me  
-
-***
-
-# Optional User Story   Comments  
-As a user, I want to be able to comment under a post  
-[Optional Feature]  
-Priority: Low  
-Risk: High  
-Story Points: 2
-Sub Stories:  
-* As a user, I want to be able to post a comment in reply to another post  
