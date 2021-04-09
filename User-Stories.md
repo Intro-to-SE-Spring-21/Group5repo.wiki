@@ -237,7 +237,7 @@ Acceptance Testing:
 
 ***
 
-# User Story #2   Logout of Account  
+# User Story #11   Logout of Account  
 As a user, I want to be able to log out of my account  
 [Additional Feature]  
 Priority: Medium  
