@@ -78,40 +78,42 @@ As a user, I want to be able to like a tweet
 Priority: High  
 Risk: Low  
 Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to click a button that will symbolize a like
-* As a user, I want to be able to click the like button to unlike a tweet if it is already liked
 
 Task Breakdown:
 * Have Like Button
 * Add 1 like to number of likes
 
 Acceptance Testing:
-* Click on a tweet from feed/home page.
-* View and press the like button and should change like number by 1 and store like number.
-* Continue on home page with tweet.
+* Click on a tweet from feed/home page
+* View and press the like button
+* Like count should increase by 1 and display updated count
+* Continue on home page with tweet
 
 ***
 
 # User Story #5   Follow a User  
-As a user, I want to be able follow a user from my user account.  
+As a user, I want to be able follow a user from my user account  
 [Core Feature]  
 Priority: High  
 Risk: Low  
 Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to click a button to follow a user
 
 Task Breakdown:
-* Click Follow User Button
+* Click Follow User button
 * Add Follower to user
 * Store information/ID about user
-* Change Button To Unfollow Button
 
 Acceptance Testing:
-* Click On the Follow Button from Home/Feed Page
-* Changes User following by 1 and for other user followed by 1.
-* Updates Follower/Following and continues on Feed Page.
+* Click On the Follow Button from home page
+* Increment followed user's Follower count by 1
+* Increment following user's Following count by 1
+* Updates both user's Follow list and continues on home page
 
 ***
 
