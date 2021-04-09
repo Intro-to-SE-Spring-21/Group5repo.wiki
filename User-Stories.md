@@ -25,8 +25,8 @@ As a user, I want to be able to create my account and my login information.
 [Additional Feature]  
 Priority: High  
 Risk: Low  
-Story Points: 2
-  
+Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to submit my login information to log into my account
 * As a user, I want to be sent directly to the home page after successfully logging in
@@ -38,10 +38,10 @@ Task Breakdown:
 * Redirect to home page
 
 Acceptance Testing:
-* After registering, login is required.
-* User enters login username and password.
-* Check database for stored username and password.
-* Login and return user to home page.
+* After registering, login is required
+* Enter login username and password
+* Check database for stored username and password
+* Login and return user to home page
 
 ***
 
@@ -51,6 +51,7 @@ As a user, I want to be able to post a tweet and have others view the post.
 Priority: High  
 Risk: Low  
 Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to click a button that allows me to post a tweet
 * As a user, I want to be able to type in a message and post it
@@ -58,16 +59,16 @@ Sub Stories:
 
 Task Breakdown:
 * Make Tweet Page
-* Enter Tweet Title
-* Enter tweet details
+* Enter Tweet title
+* Enter Tweet body
 * Redirect to home page
 
 Acceptance Testing:
-* Requires user to be logged in.
-* Click post on home/feed page.
-* Enter in title/content.
-* Stores each tweet into database.
-* Displays your tweet/ other tweets on feed.
+* Requires user to be logged in
+* Click post on home page
+* Enter in title/body
+* Store each tweet into database
+* Display  tweet and other tweets on feed
 
 ***
 
