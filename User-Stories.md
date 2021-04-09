@@ -203,8 +203,10 @@ Task Breakdown:
 * Store entered data in database to replace pre-existing data
 
 Acceptance Testing:
-* Once the user clicks on the settings button while logged in, redirects to the settings page
-* User can either change username or bio
-* Saves new data and stores it into the database
+* User must be logged in
+* Click on Settings button
+* Redirect to Settings page
+* Enter either new username or bio in form and click submit
+* Store new data in database to replace old data
 
 ***
