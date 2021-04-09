@@ -65,7 +65,7 @@ Task Breakdown:
 
 Acceptance Testing:
 * Requires user to be logged in
-* Click post on home page
+* Click Post a Beanz on home page
 * Enter in title/body
 * Store each tweet into database
 * Display tweet and other tweets on feed
@@ -124,6 +124,7 @@ As a user, I want to be able to view a user's profile and feed
 Priority: Low  
 Risk: Medium  
 Story Points: 3  
+
 Sub Stories:  
 * As a user, I want to be able to click on a user's account and view their profile
 * As a user, I want to be able to click on a user's account and view posts from them and users they follow
@@ -134,8 +135,9 @@ Task Breakdown:
 * Access database information to display information
 
 Acceptance Testing:
-* Once the user clicks on a View Profile button from home page, redirect the User Profile page
-* Displays username, handle, bio, and follow info
+* Click on View Profile button in home page user info
+* Redirect the User Profile page
+* Display username, handle, bio, and follow info
 * Feed should consist of their tweets and tweets from users they follow
 
 ***
@@ -146,6 +148,7 @@ As a user, I want to be able to view a feed of general posts
 Priority: Medium  
 Risk: Medium  
 Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to scroll through posts from all users
 
@@ -154,8 +157,9 @@ Task Breakdown
 * Access database to display tweets, tweet info, and user info
 
 Acceptance Testing:
-* Once someone enters the website, the user should be directed to the home page
-* The left column should contain the General Feed of all tweets
+* Enter website
+* Directed to home page
+* Left column contains General Feed of all tweets
 
 ***
 
@@ -166,6 +170,7 @@ As a user, I want to be able to view a list of who the user is following
 Priority: Medium  
 Risk: Low  
 Story Points: 2  
+
 Sub Stories:  
 * As a user, I want to be able to scroll through a list of who the user is following  
 * As a user, I want to be able to scroll through a list of the user's followers
@@ -176,9 +181,10 @@ Task Breakdown:
 
 
 Acceptance Testing:
-* Upon clicking Follow User, following info for both users is stored and updated
-* Click on either user's followers or following
-* Redirect to Follow Page and displays a list of followers and following users
+* Click Follow Users in home page user info
+* Follow info for both users is stored and updated
+* Click View Follows in home page user info
+* Redirect to Follow Page and display list of followers and following users
 
 ***
 
