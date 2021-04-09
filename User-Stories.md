@@ -68,7 +68,7 @@ Acceptance Testing:
 * Click post on home page
 * Enter in title/body
 * Store each tweet into database
-* Display  tweet and other tweets on feed
+* Display tweet and other tweets on feed
 
 ***
 
@@ -118,65 +118,48 @@ Acceptance Testing:
 ***
 
 # User Story #6   View User Profile  
-As a user, I want to be able to view a user's profile/tweets.  
+As a user, I want to be able to view a user's profile and feed  
 [Additional Feature]  
-Priority: High  
+Priority: Low  
 Risk: Medium  
 Story Points: 3  
 Sub Stories:  
-* As a user, I want to be able to click on a user's account and view their posts  
 * As a user, I want to be able to click on a user's account and view their profile
+* As a user, I want to be able to click on a user's account and view posts from them and users they follow
 
 Task Breakdown:
-* Create User Profile Page
-* Redirect to Profile Page via Search
-* Redirect to Profile Page via user tweet
+* Create User Profile page
+* Include user info, feed, and tweet contents
+* Redirect to User Profile page via user info
 
 Acceptance Testing:
-* Once the user clicks on a user handle from homepage, redirect the user profile page.
-* Displays follower/following info and also username and BIO.
-***
-
-# User Story #7   View Personal Feed  
-As a user, I want to be able to view my feed of other user’s posts  
-[Additional Feature]  
-Priority: High  
-Risk: Medium  
-Story Points: 3  
-Sub Stories:  
-* As a user, I want to be able to scroll through posts from users I follow.
-
-Task Breakdown:
-* Open Home Page
-* View tweets of who user is following
-
-Acceptance Testing:
-* Once a user is logged in to their account. Display a new feed.
-* The feed should consist of who they are following's tweets.
+* Once the user clicks on a View Profile button from home page, redirect the User Profile page
+* Displays username, handle, bio, and follow info
+* Feed should consist of their tweets and tweets from users they follow
 
 ***
 
-# User Story #8   View General Feed  
-As a user, I want to be able to view a feed of general posts when not logged in  
+# User Story #7   View General Feed  
+As a user, I want to be able to view a feed of general posts
 [Additional Feature]  
 Priority: Medium  
 Risk: Medium  
 Story Points: 2  
 Sub Stories:  
-* As a user, I want to be able to scroll through posts from random users while not logged in
+* As a user, I want to be able to scroll through posts from all users
 
 Task Breakdown
 * Open Home Page
-* View randomized tweets
+* View all tweets from all users
 
 Acceptance Testing:
-* Once someone enters the website, the user should be directed to the login page.
-* Click on the button and path to the feed with the randomized tweets.
+* Once someone enters the website, the user should be directed to the home page
+* The left column should contain the General Feed of all tweets
 
 ***
 
-# User Story #9   View User's Follower/Following List  
-As a user, I want to be able to view a list of a user's connections  
+# User Story #8   View User's Follower/Following List  
+As a user, I want to be able to view a list of the user's followers  
 As a user, I want to be able to view a list of who the user is following  
 [Additional Feature]  
 Priority: Medium  
@@ -192,32 +175,29 @@ Task Breakdown:
 
 
 Acceptance Testing:
-* Once the user ends up following/followed, info is stored and updated.
-* Click on either users followers or following.
-* Redirect to the page and displays a list of users followers/ following.
+* Upon clicking Follow User, following info for both users is stored and updated
+* Click on either user's followers or following
+* Redirect to Follow Page and displays a list of followers and following users
 
 ***
 
-# User Story #10   Settings Page  
-As a user, I want to be able to change login info  
+# User Story #9   Settings Page  
+As a user, I want to be able to change my bio and username  
 [Additional Feature]  
 Priority: Low  
 Risk: Low  
 Story Points: 2  
 Sub Stories:  
-* As a user, I want to be able to go to a page to change my user name
-* As a user, I want to be able to go to a page to change my password
-* As a user, I want to be able to go to a page to change my profile picture
+* As a user, I want to be able to go to a page to change my username
 * As a user, I want to be able to go to a page to change my bio
 
 Task Breakdown:
 * Create Settings Page
-* Click change username or password
-* Enter new username or password
+* Enter new username or bio into form
 
 Acceptance Testing:
-* Once the user clicks on the settings button while logged in, redirects to the settings page.
-* User can either change username, password, or edit BIO.
-* Saves new data and stores it into the database.
+* Once the user clicks on the settings button while logged in, redirects to the settings page
+* User can either change username or bio
+* Saves new data and stores it into the database
 
 ***
