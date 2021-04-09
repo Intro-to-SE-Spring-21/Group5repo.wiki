@@ -172,7 +172,7 @@ Sub Stories:
 
 Task Breakdown:
 * Create Follower/Following Page
-* Display who a user is following and followers of user
+* Access database to display follow information
 
 
 Acceptance Testing:
@@ -194,7 +194,7 @@ Sub Stories:
 
 Task Breakdown:
 * Create Settings Page
-* Enter new username or bio into form
+* Store entered data in database to replace pre-existing data
 
 Acceptance Testing:
 * Once the user clicks on the settings button while logged in, redirects to the settings page
