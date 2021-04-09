@@ -33,8 +33,8 @@ Sub Stories:
 
 Task Breakdown:
 * Make Login Page
-* Enter username
-* Enter password
+* Enter username and password
+* Verify login information
 * Redirect to home page
 
 Acceptance Testing:
@@ -59,8 +59,8 @@ Sub Stories:
 
 Task Breakdown:
 * Make Tweet Page
-* Enter Tweet title
-* Enter Tweet body
+* Enter Tweet title and body
+* Store information in database
 * Redirect to home page
 
 Acceptance Testing:
