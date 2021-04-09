@@ -21,7 +21,7 @@ Acceptance Testing:
 
 ***
 
-# User Story #2   Login  
+# User Story #2   Login to Account  
 As a user, I want to be able to create my account and my login information.  
 [Additional Feature]  
 Priority: High  
