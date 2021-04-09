@@ -12,7 +12,6 @@ Task Breakdown:
 * Make Register Page
 * Create/Enter username/handle
 * Create/Enter password/confirm password
-* Redirect to home page
 
 Acceptance Testing:
 * Once a user decides to create an account, clicks register.
@@ -30,7 +29,7 @@ Story Points: 2
   
 Sub Stories:  
 * As a user, I want to be able to submit my login information to log into my account
-* As a user, I want to be sent directly to my feed after successfully logging in
+* As a user, I want to be sent directly to the home page after successfully logging in
 
 Task Breakdown:
 * Make Login Page
@@ -42,7 +41,7 @@ Acceptance Testing:
 * After registering, login is required.
 * User enters login username and password.
 * Check database for stored username and password.
-* Login and return user to feed/home page.
+* Login and return user to home page.
 
 ***
 
