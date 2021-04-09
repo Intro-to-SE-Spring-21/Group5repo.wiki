@@ -1,5 +1,5 @@
 # User Story #1   Register Account  
-As a user, I want to be able to create my account and login information.  
+As a user, I want to be able to create my account and login information  
 [Additional Feature]  
 Priority: High  
 Risk: Low  
@@ -58,7 +58,7 @@ Sub Stories:
 * As a user, I want my post to be visible by those who follow me
 
 Task Breakdown:
-* Make Tweet Page
+* Make Post a Beanz Page
 * Enter Tweet title and body
 * Store information in database
 * Redirect to home page
@@ -83,8 +83,9 @@ Sub Stories:
 * As a user, I want to be able to click a button that will symbolize a like
 
 Task Breakdown:
-* Have Like Button
+* Create Like button
 * Add 1 like to number of likes
+* Show updated like count
 
 Acceptance Testing:
 * Click on a tweet from feed/home page
@@ -105,9 +106,9 @@ Sub Stories:
 * As a user, I want to be able to click a button to follow a user
 
 Task Breakdown:
-* Click Follow User button
-* Add Follower to user
-* Store information/ID about user
+* Create Follow User button
+* Add Follower to followed user and Following to following user
+* Store follow information for both users
 
 Acceptance Testing:
 * Click On the Follow Button from home page
@@ -130,7 +131,7 @@ Sub Stories:
 Task Breakdown:
 * Create User Profile page
 * Include user info, feed, and tweet contents
-* Redirect to User Profile page via user info
+* Access database information to display information
 
 Acceptance Testing:
 * Once the user clicks on a View Profile button from home page, redirect the User Profile page
@@ -149,8 +150,8 @@ Sub Stories:
 * As a user, I want to be able to scroll through posts from all users
 
 Task Breakdown
-* Open Home Page
-* View all tweets from all users
+* Create General Feed on home page
+* Access database to display tweets, tweet info, and user info
 
 Acceptance Testing:
 * Once someone enters the website, the user should be directed to the home page
