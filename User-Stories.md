@@ -3,7 +3,7 @@ As a user, I want to be able to create my account and login information
 [Additional Feature]  
 Priority: High  
 Risk: Low  
-Story Points: 2  
+Story Points: 4  
 
 Sub Stories:  
 * As a user, I want to be able to click the Register button and set up my account
@@ -25,7 +25,7 @@ As a user, I want to be able to log into my account
 [Additional Feature]  
 Priority: High  
 Risk: Low  
-Story Points: 2  
+Story Points: 4  
 
 Sub Stories:  
 * As a user, I want to be able to submit my login information to log into my account
@@ -51,7 +51,7 @@ As a user, I want to be able to post a tweet and have others view the post.
 [Core Feature]  
 Priority: High  
 Risk: Low  
-Story Points: 2  
+Story Points: 4  
 
 Sub Stories:  
 * As a user, I want to be able to click a button that allows me to post a tweet
@@ -101,7 +101,7 @@ As a user, I want to be able follow a user from my user account
 [Core Feature]  
 Priority: High  
 Risk: Low  
-Story Points: 2  
+Story Points: 3   
 
 Sub Stories:  
 * As a user, I want to be able to click a button to follow a user
@@ -150,7 +150,7 @@ As a user, I want to be able to view a feed of general posts
 [Additional Feature]  
 Priority: Medium  
 Risk: Medium  
-Story Points: 2  
+Story Points: 4  
 
 Sub Stories:  
 * As a user, I want to be able to scroll through posts from all users
@@ -172,7 +172,7 @@ As a user, I want to be able to view a list of who the user is following
 [Additional Feature]  
 Priority: Medium  
 Risk: Low  
-Story Points: 2  
+Story Points: 3  
 
 Sub Stories:  
 * As a user, I want to be able to scroll through a list of who the user is following  
@@ -194,7 +194,7 @@ As a user, I want to be able to change my bio and username
 [Additional Feature]  
 Priority: Low  
 Risk: Low  
-Story Points: 2  
+Story Points: 4  
 
 Sub Stories:  
 * As a user, I want to be able to go to a page to change my username
@@ -219,7 +219,7 @@ As a user, I want to be able to view who liked a tweet
 [Additional Feature]  
 Priority: Low  
 Risk: Low  
-Story Points: 2  
+Story Points: 3  
 
 Sub Stories:  
 * As a user, I want to be able to see who liked each tweet
